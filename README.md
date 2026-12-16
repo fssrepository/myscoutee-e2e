@@ -63,8 +63,8 @@ the bundled SSH transport. These checks need no application stack or real browse
 For a release, update `package.json`, `package-lock.json` and `CHANGELOG.md`, commit
 the tested source, then create and push an annotated `vX.Y.Z` tag matching the
 package version. The tag-triggered release workflow checks that identity, runs
-the tests on Node.js 22, publishes the tested tarball to GitHub Packages, verifies
-registry integrity and creates a GitHub Release with the tarball and SHA-256 sum.
+the tests on Node.js 22, publishes the tested tarball to GitHub Packages and
+verifies the registry integrity.
 The workflow uses its repository `GITHUB_TOKEN` with `packages: write`.
 
 Update consumers explicitly after publication:
